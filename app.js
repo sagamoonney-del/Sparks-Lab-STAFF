@@ -7,8 +7,8 @@ const iniciales = (n) => n.split(" ").slice(0, 2).map((w) => w[0]).join("").toUp
 function persona(p, i) {
   const c = ["red", "or", "teal", "lav", "mint"][i % 5];
   return `<article class="persona">
-    <div class="foto ${c}"><span>${esc(iniciales(p.nombre))}</span>
-      <img src="${esc(p.foto || "")}" alt="Foto de ${esc(p.nombre)}" loading="lazy" onerror="this.remove()"></div>
+    <div class="foto"><span class="${c}">${esc(iniciales(p.nombre))}</span>
+      <img src="${esc(p.foto || "")}" alt="Foto de ${esc(p.nombre)}" onload="this.previousElementSibling.style.display='none'" onerror="this.remove()"></div>
     <h3>${esc(p.nombre)}</h3><p>${esc(p.rol)}</p>${p.estado ? pill(p.estado) : ""}</article>`;
 }
 
