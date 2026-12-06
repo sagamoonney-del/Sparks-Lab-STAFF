@@ -8,7 +8,7 @@ function persona(p, i) {
   const c = ["red", "or", "teal", "lav", "mint"][i % 5];
   const ini = `<span class="${c}">${esc(iniciales(p.nombre))}</span>`;
   return `<article class="persona">
-    <div class="foto"><img src="${esc(p.foto || "")}" alt="Foto de ${esc(p.nombre)}" onerror="this.parentNode.innerHTML=this.dataset.ini" data-ini="${esc(ini)}"></div>
+    <div class="foto"><img src="${esc(p.foto || "")}" style="transform:scale(${Number(p.zoom) || 1})" alt="Foto de ${esc(p.nombre)}" onerror="this.parentNode.innerHTML=this.dataset.ini" data-ini="${esc(ini)}"></div>
     <h3>${esc(p.nombre)}</h3><p>${esc(p.rol)}</p>${p.estado ? pill(p.estado) : ""}</article>`;
 }
 
