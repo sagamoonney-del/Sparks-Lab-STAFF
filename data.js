@@ -3,7 +3,7 @@ const ENLACES = [
   { icono: "📋", titulo: "Notion de tareas", texto: "Pega aquí el enlace de vuestro Notion", url: "#" },
   { icono: "📁", titulo: "Drive", texto: "Documentos y archivos compartidos", url: "#" },
   { icono: "💬", titulo: "Canal oficial", texto: "WhatsApp o Discord del equipo", url: "#" },
-  { icono: "📸", titulo: "Instagram", texto: "@sparkslab", url: "#" }
+  { icono: "📸", titulo: "Instagram", texto: "@sparkslab", url: "https://www.instagram.com/sparks__lab/" }
 ];
 
 // foto: nombre del archivo dentro de la carpeta fotos/
