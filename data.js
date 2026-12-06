@@ -1,4 +1,4 @@
-// ===== EDITA AQUÍ: todo el contenido del panel =====
+// 
 const ENLACES = [
   { icono: "📋", titulo: "Notion de tareas", texto: "Pega aquí el enlace de vuestro Notion", url: "#" },
   { icono: "📁", titulo: "Drive", texto: "Documentos y archivos compartidos", url: "#" },
@@ -7,8 +7,9 @@ const ENLACES = [
 ];
 
 // foto: nombre del archivo dentro de la carpeta fotos/
+// zoom (opcional): acerca la foto para recortar bordes transparentes. 1 = normal, 1.4 = más cerca
 const DIRECCION = [
-  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg" },
+  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.4 },
   { nombre: "Melissa García",   rol: "Dirección General", foto: "fotos/melissa.jpg" },
   { nombre: "Sharely Mallma",   rol: "Dirección General", foto: "fotos/sharely.jpg" }
 ];
