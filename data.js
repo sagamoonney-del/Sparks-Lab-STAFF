@@ -9,7 +9,7 @@ const ENLACES = [
 // foto: nombre del archivo dentro de la carpeta fotos/
 // zoom (opcional): acerca la foto para recortar bordes transparentes. 1 = normal, 1.4 = más cerca
 const DIRECCION = [
-  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.4 },
+  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.2 },
   { nombre: "Melissa García",   rol: "Dirección General", foto: "fotos/melissa.jpg" },
   { nombre: "Sharely Mallma",   rol: "Dirección General", foto: "fotos/sharely.jpg" }
 ];
