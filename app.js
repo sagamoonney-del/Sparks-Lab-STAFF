@@ -1,0 +1,30 @@
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const COLOR = { "Activo": "teal", "En pausa": "or", "Nuevo": "lav", "Por confirmar": "red", "Pendiente": "or", "En curso": "lav", "Listo": "teal" };
+const pill = (e) => `<span class="pill ${COLOR[e] || "lav"}">${esc(e)}</span>`;
+const iniciales = (n) => n.split(" ").slice(0, 2).map((w) => w[0]).join("").toUpperCase();
+
+function persona(p, i) {
+  const c = ["red", "or", "teal", "lav", "mint"][i % 5];
+  return `<article class="persona">
+    <div class="foto ${c}"><span>${esc(iniciales(p.nombre))}</span>
+      <img src="${esc(p.foto || "")}" alt="Foto de ${esc(p.nombre)}" loading="lazy" onerror="this.remove()"></div>
+    <h3>${esc(p.nombre)}</h3><p>${esc(p.rol)}</p>${p.estado ? pill(p.estado) : ""}</article>`;
+}
+
+$("#enlaces-lista").innerHTML = ENLACES.map((e) =>
+  `<a class="card" href="${esc(e.url)}" target="_blank" rel="noopener"><h3>${e.icono} ${esc(e.titulo)}</h3><p>${esc(e.texto)}</p></a>`).join("");
+$("#direccion-lista").innerHTML = DIRECCION.map(persona).join("");
+
+function pintarIntegrantes() {
+  const f = $("#filtro").value;
+  const l = INTEGRANTES.filter((p) => !f || p.estado === f);
+  $("#integrantes-lista").innerHTML = l.length ? l.map(persona).join("") : '<p class="vacio">No hay integrantes con ese estado.</p>';
+}
+$("#filtro").addEventListener("change", pintarIntegrantes);
+pintarIntegrantes();
+
+$("#tareas-cuerpo").innerHTML = TAREAS.map((t) =>
+  `<tr><td>${esc(t.tarea)}</td><td>${esc(t.proyecto)}</td><td>${esc(t.responsable)}</td><td>${esc(t.fecha)}</td><td>${pill(t.estado)}</td></tr>`).join("");
+$("#reuniones-lista").innerHTML = REUNIONES.map((r) =>
+  `<div class="card"><h3>${esc(r.titulo)}</h3><p>🗓 ${esc(r.cuando)}</p><p>📍 ${esc(r.donde)}</p></div>`).join("");
