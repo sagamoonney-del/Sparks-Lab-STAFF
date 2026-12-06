@@ -21,7 +21,7 @@ h2{font-size:1.5rem;margin:0 0 4px;font-weight:800}.sub{opacity:.8;margin:0 0 16
 .fila{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.fila .pill{font-size:1rem;padding:9px 22px}
 .persona{text-align:center;background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:18px 12px}
 .persona h3{margin:.6em 0 0;font-size:1rem}.persona p{margin:.1em 0 .5em;font-size:.85rem;opacity:.85}
-.foto{position:relative;width:130px;height:130px;margin:0 auto;border-radius:50%;overflow:hidden;display:grid;place-items:center;font-size:2rem;font-weight:800;border:0}
+.foto{position:relative;width:195px;height:195px;margin:0 auto;border-radius:50%;overflow:hidden;display:grid;place-items:center;font-size:3rem;font-weight:800;border:0}
 .foto span{position:absolute;inset:0;display:grid;place-items:center}
 .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 select{font:inherit;font-size:.88rem;padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:#ffffff26;color:#fff;margin-bottom:14px}
@@ -32,5 +32,8 @@ th{font-size:.78rem;opacity:.75}tr:last-child td{border:0}
 .vacio{opacity:.75}
 footer{text-align:center;padding:44px 18px;opacity:.85;font-size:.85rem}footer img{height:44px;display:block;margin:0 auto 8px}
 /* La foto nunca lleva color de fondo propio */
-.foto{background:#ffffff26!important;border:0!important;box-shadow:none!important;outline:0!important}
+.foto{background:transparent!important;border:0!important;box-shadow:none!important;outline:0!important}
 .foto::before,.foto::after{content:none!important}
+/* Tarjetas de personas: columnas más anchas para la foto grande */
+#direccion-lista,#integrantes-lista{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.foto{max-width:100%;height:auto!important;aspect-ratio:1}
