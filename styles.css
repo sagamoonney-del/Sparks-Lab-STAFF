@@ -31,3 +31,6 @@ table{border-collapse:collapse;width:100%;min-width:560px}th,td{padding:11px 14p
 th{font-size:.78rem;opacity:.75}tr:last-child td{border:0}
 .vacio{opacity:.75}
 footer{text-align:center;padding:44px 18px;opacity:.85;font-size:.85rem}footer img{height:44px;display:block;margin:0 auto 8px}
+/* La foto nunca lleva color de fondo propio */
+.foto{background:#ffffff26!important;border:0!important;box-shadow:none!important;outline:0!important}
+.foto::before,.foto::after{content:none!important}
