@@ -37,3 +37,11 @@ footer{text-align:center;padding:44px 18px;opacity:.85;font-size:.85rem}footer i
 /* Tarjetas de personas: columnas más anchas para la foto grande */
 #direccion-lista,#integrantes-lista{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .foto{max-width:100%;height:auto!important;aspect-ratio:1}
+
+/* Foto con audio */
+.fotowrap{position:relative;width:195px;max-width:100%;margin:0 auto}
+.fotowrap .foto{width:100%}
+.fotowrap[data-audio]{cursor:pointer}
+.badge{position:absolute;right:4px;bottom:6px;width:44px;height:44px;border-radius:50%;background:#ffaa3b;display:grid;place-items:center;font-size:1.2rem;box-shadow:0 2px 8px #0004}
+.sonando .badge{animation:pulso .8s infinite alternate}
+@keyframes pulso{from{transform:scale(1)}to{transform:scale(1.18)}}
