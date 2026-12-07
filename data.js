@@ -1,15 +1,16 @@
-// 
+// ===== EDITA AQUÍ: todo el contenido del panel =====
 const ENLACES = [
   { icono: "📋", titulo: "Notion de tareas", texto: "Pega aquí el enlace de vuestro Notion", url: "#" },
   { icono: "📁", titulo: "Drive", texto: "Documentos y archivos compartidos", url: "#" },
   { icono: "💬", titulo: "Canal oficial", texto: "WhatsApp o Discord del equipo", url: "#" },
-  { icono: "📸", titulo: "Instagram", texto: "@sparkslab", url: "https://www.instagram.com/sparks__lab/" }
+  { icono: "📸", titulo: "Instagram", texto: "@sparks__lab", url: "https://www.instagram.com/sparks__lab/" }
 ];
 
 // foto: nombre del archivo dentro de la carpeta fotos/
+// audio (opcional): archivo dentro de la carpeta audios/ que suena al tocar la foto
 // zoom (opcional): acerca la foto para recortar bordes transparentes. 1 = normal, 1.4 = más cerca
 const DIRECCION = [
-  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.2 },
+  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.4, audio: "audios/geraldine.mp3" },
   { nombre: "Melissa García",   rol: "Dirección General", foto: "fotos/melissa.jpg" },
   { nombre: "Sharely Mallma",   rol: "Dirección General", foto: "fotos/sharely.jpg" }
 ];
