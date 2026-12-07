@@ -10,7 +10,7 @@ const ENLACES = [
 // audio (opcional): archivo dentro de la carpeta audios/ que suena al tocar la foto
 // zoom (opcional): acerca la foto para recortar bordes transparentes. 1 = normal, 1.4 = más cerca
 const DIRECCION = [
-  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.2, audio: "audios/geraldine.mp3" },
+  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.1, audio: "audios/geraldine.mp3" },
   { nombre: "Melissa García",   rol: "Dirección General", foto: "fotos/melissa.jpg" },
   { nombre: "Sharely Mallma",   rol: "Dirección General", foto: "fotos/sharely.jpg" }
 ];
