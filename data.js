@@ -10,15 +10,19 @@ const ENLACES = [
 // audio (opcional): archivo dentro de la carpeta audios/ que suena al tocar la foto
 // zoom (opcional): acerca la foto para recortar bordes transparentes. 1 = normal, 1.4 = más cerca
 const DIRECCION = [
-  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.1, audio: "audios/geraldine.mp3" },
+  { nombre: "Geraldine Dávila", rol: "Dirección General", foto: "fotos/geraldine.jpg", zoom: 1.4, audio: "audios/geraldine.mp3" },
   { nombre: "Melissa García",   rol: "Dirección General", foto: "fotos/melissa.jpg" },
   { nombre: "Sharely Mallma",   rol: "Dirección General", foto: "fotos/sharely.jpg" }
 ];
 
 // estado: "Activo" | "En pausa" | "Nuevo" | "Por confirmar"
 const INTEGRANTES = [
-  { nombre: "Nombre Apellido", rol: "Área o rol", estado: "Activo", foto: "fotos/integrante1.jpg" },
-  { nombre: "Nombre Apellido", rol: "Área o rol", estado: "Nuevo",  foto: "fotos/integrante2.jpg" }
+  { nombre: "Melissa Malca",      rol: "Legal y Compliance",          estado: "Activo", foto: "fotos/melissa-malca.jpg" },
+  { nombre: "Gael Rodríguez",     rol: "Oportunidades",               estado: "Activo", foto: "fotos/gael.jpg" },
+  { nombre: "Anel Garcia",        rol: "Relaciones Institucionales",  estado: "Activo", foto: "fotos/anel.jpg" },
+  { nombre: "Trahisy Ordoñez",    rol: "Comunicación (social media)", estado: "Activo", foto: "fotos/trahisy.jpg" },
+  { nombre: "Christopher Ortega", rol: "Sonion",                      estado: "Activo", foto: "fotos/christopher.jpg" },
+  { nombre: "Stephano Obando",    rol: "Redacción STEAM + B",         estado: "Activo", foto: "fotos/stephano.jpg" }
 ];
 
 // estado: "Pendiente" | "En curso" | "Listo"
