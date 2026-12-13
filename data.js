@@ -21,7 +21,7 @@ const INTEGRANTES = [
   { nombre: "Gael Rodríguez",     rol: "Oportunidades",               estado: "Activo", foto: "fotos/gael.jpg" },
   { nombre: "Anel Garcia",        rol: "Relaciones Institucionales",  estado: "Activo", foto: "fotos/anel.jpg" },
   { nombre: "Trahisy Ordoñez",    rol: "Comunicación (social media)", estado: "Activo", foto: "fotos/trahisy.jpg" },
-  { nombre: "Christopher Ortega", rol: "Sonion",                      estado: "Activo", foto: "fotos/christopher.jpg" },
+  { nombre: "Christopher Ortega", rol: "Flotante",                      estado: "Activo", foto: "fotos/christopher.jpg" },
   { nombre: "Stephano Obando",    rol: "Redacción STEAM + B",         estado: "Activo", foto: "fotos/stephano.jpg" }
 ];
 
